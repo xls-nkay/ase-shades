@@ -1,0 +1,149 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collection &amp; Order | ASE</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">ASE</a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mainNav"
+      >
+        &#9776;
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="collection.html" class="active">Collection &amp; Order</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-main">
+    <section class="collection-section" aria-labelledby="collection-heading">
+      <h1 id="collection-heading">ASE Shades Collection</h1>
+      <p class="section-subtitle">Select a style filter below to browse available frames.</p>
+
+      <div class="filter-bar" role="group" aria-label="Filter frames by style">
+        <button type="button" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="classic">Classic</button>
+        <button type="button" class="filter-btn" data-filter="aviator">Aviator</button>
+        <button type="button" class="filter-btn" data-filter="square">Square</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <article class="product-card" data-category="classic">
+          <img
+            src="images/merlot-classic.jpg"
+            alt="Merlot Classic sunglasses with polished burgundy frames and dark lenses"
+          />
+          <div class="product-info">
+            <h3>Merlot Classic</h3>
+            <p class="price">GHS 250</p>
+            <p>Clean everyday silhouette with deep burgundy frames.</p>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="aviator">
+          <img
+            src="images/dusk-aviator.jpg"
+            alt="Dusk Aviator sunglasses with burgundy-tinted metal rims and warm lenses"
+          />
+          <div class="product-info">
+            <h3>Dusk Aviator</h3>
+            <p class="price">GHS 280</p>
+            <p>Lightweight aviator frame with warm tinted lenses.</p>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="square">
+          <img
+            src="images/velour-square.jpg"
+            alt="Velour Square sunglasses featuring structured square frames and dark lenses"
+          />
+          <div class="product-info">
+            <h3>Velour Square</h3>
+            <p class="price">GHS 260</p>
+            <p>Structured square frame built for a bold finish.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="order-section" aria-labelledby="order-heading">
+      <div class="form-card">
+        <h2 id="order-heading">Order or Customer Inquiry</h2>
+        <p>Complete the form below to request a pair or ask a question.</p>
+
+        <form id="orderForm" novalidate>
+          <div class="form-group">
+            <label for="customerName">Full Name</label>
+            <input
+              type="text"
+              id="customerName"
+              name="customerName"
+              placeholder="Enter your full name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="customerEmail">Email Address</label>
+            <input
+              type="email"
+              id="customerEmail"
+              name="customerEmail"
+              placeholder="you@example.com"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="shadeModel">Shade Model</label>
+            <select id="shadeModel" name="shadeModel" required>
+              <option value="">Select a model</option>
+              <option value="Merlot Classic">Merlot Classic (GHS 250)</option>
+              <option value="Dusk Aviator">Dusk Aviator (GHS 280)</option>
+              <option value="Velour Square">Velour Square (GHS 260)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="orderMessage">Delivery Area or Note</label>
+            <textarea
+              id="orderMessage"
+              name="orderMessage"
+              rows="4"
+              placeholder="Share your delivery location or question"
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send Request</button>
+          <p id="formFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 ASE Shades. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
